@@ -1,6 +1,28 @@
 {
   "format": "mako-registry/1",
   "name": "mako plugins",
-  "plugins": [],
-  "blocklist": []
+  "plugins": [
+    {
+      "id": "okf",
+      "name": "OKF Knowledge",
+      "description": "OKF (Open Knowledge Format) v0.2 project knowledge vault with Markdown notes, wiki-links, knowledge graph, agent tools, and AI-assisted Q\u0026A",
+      "homepage": "https://github.com/ironpark/mako/tree/main/examples/plugins/okf",
+      "publisher": "ironpark",
+      "key": "ed25519:VWFVTaJFPAWuQjU7wQUbYiBdbOGYF1al8oZ9sIcsCY4",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "api": 1,
+          "url": "https://github.com/ironpark/mako-plugins/releases/download/okf-v0.3.0/okf-0.3.0.makoplugin",
+          "sha256": "d518e31d34af284ce71f683475b94f4960591840496b20ff17820030fd0079c9",
+          "size": 216542,
+          "permissions": [
+            "fs:data",
+            "decision",
+            "agents:ask"
+          ]
+        }
+      ]
+    }
+  ]
 }
