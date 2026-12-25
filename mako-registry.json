@@ -171,6 +171,16 @@
       "key": "ed25519:CC7KsAV1dbTl7gUB0rfO9Tf4jHPgqggnMQYkd6qdlcs",
       "versions": [
         {
+          "version": "0.2.1",
+          "api": 2,
+          "url": "https://github.com/charoiteset/mako-plugin-huddle/releases/download/v0.2.1/huddle-0.2.1.makoplugin",
+          "sha256": "f73e6652094d752b6fdc7bf001d7bf821f31904d86cda308ccc319230738346f",
+          "size": 511240,
+          "permissions": [
+            "fs:data"
+          ]
+        },
+        {
           "version": "0.2.0",
           "api": 2,
           "url": "https://github.com/charoiteset/mako-plugin-huddle/releases/download/v0.2.0/huddle-0.2.0.makoplugin",
