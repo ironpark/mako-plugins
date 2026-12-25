@@ -130,7 +130,7 @@
     {
       "id": "okf",
       "name": "OKF Knowledge",
-      "description": "OKF (Open Knowledge Format) v0.2 project knowledge vault with Markdown notes, wiki-links, knowledge graph, agent tools, and AI-assisted Q&A",
+      "description": "OKF (Open Knowledge Format) v0.2 project knowledge vault with Markdown notes, wiki-links, knowledge graph, agent tools, and AI-assisted Q\u0026A",
       "homepage": "https://github.com/ironpark/mako/tree/main/examples/plugins/okf",
       "publisher": "ironpark",
       "key": "ed25519:VWFVTaJFPAWuQjU7wQUbYiBdbOGYF1al8oZ9sIcsCY4",
