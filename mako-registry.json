@@ -3,6 +3,69 @@
   "name": "mako plugins",
   "plugins": [
     {
+      "id": "definition",
+      "name": "Definition",
+      "description": "Short definitions of the hard words in the open chat",
+      "homepage": "https://github.com/charoiteset/mako-plugin-definition",
+      "publisher": "charoiteset",
+      "key": "ed25519:CC7KsAV1dbTl7gUB0rfO9Tf4jHPgqggnMQYkd6qdlcs",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "api": 2,
+          "url": "https://github.com/charoiteset/mako-plugin-definition/releases/download/v0.4.0/definition-0.4.0.makoplugin",
+          "sha256": "272d3fa499453d363ef3b399654632ca463b99d680aec746d4f7a0437c95e6dd",
+          "size": 29601,
+          "permissions": [
+            "fs:data",
+            "sessions:read"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disk-management",
+      "name": "Disk management",
+      "description": "See which developer caches fill up your Mac, and clean them up with an agent",
+      "homepage": "https://github.com/charoiteset/mako-plugin-disk-management",
+      "publisher": "charoiteset",
+      "key": "ed25519:CC7KsAV1dbTl7gUB0rfO9Tf4jHPgqggnMQYkd6qdlcs",
+      "versions": [
+        {
+          "version": "0.6.0",
+          "api": 2,
+          "url": "https://github.com/charoiteset/mako-plugin-disk-management/releases/download/v0.6.0/disk-management-0.6.0.makoplugin",
+          "sha256": "c6d705b7e57b7db6b6a01b36751d5cf70a55ef2d9af2f1e62355f9f3e2d40d65",
+          "size": 44992,
+          "permissions": [
+            "fs:data"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feed",
+      "name": "Feed",
+      "description": "What happened on your pull requests, and a board of all your GitHub repositories",
+      "homepage": "https://github.com/charoiteset/mako-plugin-feed",
+      "publisher": "charoiteset",
+      "key": "ed25519:CC7KsAV1dbTl7gUB0rfO9Tf4jHPgqggnMQYkd6qdlcs",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "api": 2,
+          "url": "https://github.com/charoiteset/mako-plugin-feed/releases/download/v0.1.0/feed-0.1.0.makoplugin",
+          "sha256": "5d7b03fd459a3a33ed528f106804e4cf0e2b7b8b47f5ede6eca513ba5ef53ba4",
+          "size": 121417,
+          "permissions": [
+            "fs:data",
+            "fs:project",
+            "sessions:read"
+          ]
+        }
+      ]
+    },
+    {
       "id": "okf",
       "name": "OKF Knowledge",
       "description": "OKF (Open Knowledge Format) v0.2 project knowledge vault with Markdown notes, wiki-links, knowledge graph, agent tools, and AI-assisted Q\u0026A",
