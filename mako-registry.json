@@ -3,6 +3,30 @@
   "name": "mako plugins",
   "plugins": [
     {
+      "id": "agent-map",
+      "name": "Agent map",
+      "description": "See all your agents on a whiteboard: who works, who waits, and how they relate",
+      "homepage": "https://github.com/charoiteset/mako-plugin-agent-map",
+      "publisher": "charoiteset",
+      "key": "ed25519:CC7KsAV1dbTl7gUB0rfO9Tf4jHPgqggnMQYkd6qdlcs",
+      "versions": [
+        {
+          "version": "0.23.5",
+          "api": 2,
+          "url": "https://github.com/charoiteset/mako-plugin-agent-map/releases/download/v0.23.5/agent-map-0.23.5.makoplugin",
+          "sha256": "2174f9cb27181967665bd5ed558e4acf46b7d3da7c8438d5ec649c62698da86f",
+          "size": 170091,
+          "permissions": [
+            "sessions:read",
+            "storage",
+            "sessions:write",
+            "fs:project",
+            "fs:data"
+          ]
+        }
+      ]
+    },
+    {
       "id": "definition",
       "name": "Definition",
       "description": "Short definitions of the hard words in the open chat",
@@ -20,6 +44,24 @@
             "fs:data",
             "sessions:read"
           ]
+        }
+      ]
+    },
+    {
+      "id": "dictation",
+      "name": "Dictation",
+      "description": "Say your message instead of typing it, as spoken or as a clear prompt",
+      "homepage": "https://github.com/charoiteset/mako-plugin-dictation",
+      "publisher": "charoiteset",
+      "key": "ed25519:CC7KsAV1dbTl7gUB0rfO9Tf4jHPgqggnMQYkd6qdlcs",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "api": 2,
+          "url": "https://github.com/charoiteset/mako-plugin-dictation/releases/download/v1.5.1/dictation-1.5.1.makoplugin",
+          "sha256": "d2a466f2e2d11c83246c353673a216b0ea4156a4724575619bdccacdf805acaa",
+          "size": 714217,
+          "permissions": []
         }
       ]
     },
@@ -66,9 +108,29 @@
       ]
     },
     {
+      "id": "huddle",
+      "name": "Huddle",
+      "description": "A voice call with a team of AI colleagues",
+      "homepage": "https://github.com/charoiteset/mako-plugin-huddle",
+      "publisher": "charoiteset",
+      "key": "ed25519:CC7KsAV1dbTl7gUB0rfO9Tf4jHPgqggnMQYkd6qdlcs",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "api": 2,
+          "url": "https://github.com/charoiteset/mako-plugin-huddle/releases/download/v0.1.0/huddle-0.1.0.makoplugin",
+          "sha256": "141e97aa5314ee28e51c1778151c22851227538e985af74f175fdfc3afe33cd6",
+          "size": 505033,
+          "permissions": [
+            "fs:data"
+          ]
+        }
+      ]
+    },
+    {
       "id": "okf",
       "name": "OKF Knowledge",
-      "description": "OKF (Open Knowledge Format) v0.2 project knowledge vault with Markdown notes, wiki-links, knowledge graph, agent tools, and AI-assisted Q\u0026A",
+      "description": "OKF (Open Knowledge Format) v0.2 project knowledge vault with Markdown notes, wiki-links, knowledge graph, agent tools, and AI-assisted Q&A",
       "homepage": "https://github.com/ironpark/mako/tree/main/examples/plugins/okf",
       "publisher": "ironpark",
       "key": "ed25519:VWFVTaJFPAWuQjU7wQUbYiBdbOGYF1al8oZ9sIcsCY4",
@@ -83,6 +145,26 @@
             "fs:data",
             "decision",
             "agents:ask"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "player-for-spotify",
+      "name": "Player for Spotify",
+      "description": "Play Spotify inside Mako, with visuals that follow the music",
+      "homepage": "https://github.com/charoiteset/mako-plugin-player-for-spotify",
+      "publisher": "charoiteset",
+      "key": "ed25519:CC7KsAV1dbTl7gUB0rfO9Tf4jHPgqggnMQYkd6qdlcs",
+      "versions": [
+        {
+          "version": "0.11.3",
+          "api": 2,
+          "url": "https://github.com/charoiteset/mako-plugin-player-for-spotify/releases/download/v0.11.3/player-for-spotify-0.11.3.makoplugin",
+          "sha256": "c7dd42766996eec5b471b302a5e7a1c8585a1ffc243f5d6fd67a5209bbb05007",
+          "size": 97132,
+          "permissions": [
+            "fs:data"
           ]
         }
       ]
