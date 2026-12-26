@@ -11,6 +11,20 @@
       "key": "ed25519:CC7KsAV1dbTl7gUB0rfO9Tf4jHPgqggnMQYkd6qdlcs",
       "versions": [
         {
+          "version": "0.26.1",
+          "api": 2,
+          "url": "https://github.com/charoiteset/mako-plugin-agent-map/releases/download/v0.26.1/agent-map-0.26.1.makoplugin",
+          "sha256": "cc9f95d9ad12a55ca515e4c456ca9a79626836a90c539aebe14fc7e6def8838f",
+          "size": 191114,
+          "permissions": [
+            "sessions:read",
+            "storage",
+            "sessions:write",
+            "fs:project",
+            "fs:data"
+          ]
+        },
+        {
           "version": "0.26.0",
           "api": 2,
           "url": "https://github.com/charoiteset/mako-plugin-agent-map/releases/download/v0.26.0/agent-map-0.26.0.makoplugin",
@@ -77,6 +91,17 @@
       "key": "ed25519:CC7KsAV1dbTl7gUB0rfO9Tf4jHPgqggnMQYkd6qdlcs",
       "versions": [
         {
+          "version": "0.5.1",
+          "api": 2,
+          "url": "https://github.com/charoiteset/mako-plugin-definition/releases/download/v0.5.1/definition-0.5.1.makoplugin",
+          "sha256": "acfa3663f5bc2a4e6f2fb415c6a12851f2aa95ed98cc73ec1a14c0ce5a21b646",
+          "size": 41046,
+          "permissions": [
+            "fs:data",
+            "sessions:read"
+          ]
+        },
+        {
           "version": "0.5.0",
           "api": 2,
           "url": "https://github.com/charoiteset/mako-plugin-definition/releases/download/v0.5.0/definition-0.5.0.makoplugin",
@@ -108,6 +133,14 @@
       "publisher": "charoiteset",
       "key": "ed25519:CC7KsAV1dbTl7gUB0rfO9Tf4jHPgqggnMQYkd6qdlcs",
       "versions": [
+        {
+          "version": "1.6.2",
+          "api": 2,
+          "url": "https://github.com/charoiteset/mako-plugin-dictation/releases/download/v1.6.2/dictation-1.6.2.makoplugin",
+          "sha256": "65d6a30c0617b99c341476acbc5b20778a3c50f7a893408ae353b578a27d8c5d",
+          "size": 738774,
+          "permissions": []
+        },
         {
           "version": "1.6.1",
           "api": 2,
@@ -143,6 +176,16 @@
       "key": "ed25519:CC7KsAV1dbTl7gUB0rfO9Tf4jHPgqggnMQYkd6qdlcs",
       "versions": [
         {
+          "version": "0.7.1",
+          "api": 2,
+          "url": "https://github.com/charoiteset/mako-plugin-disk-management/releases/download/v0.7.1/disk-management-0.7.1.makoplugin",
+          "sha256": "7cfe4b90acd0eeee13a304486d561c707b5dce28901a53e4885947aeb2ef5454",
+          "size": 51343,
+          "permissions": [
+            "fs:data"
+          ]
+        },
+        {
           "version": "0.7.0",
           "api": 2,
           "url": "https://github.com/charoiteset/mako-plugin-disk-management/releases/download/v0.7.0/disk-management-0.7.0.makoplugin",
@@ -172,6 +215,18 @@
       "publisher": "charoiteset",
       "key": "ed25519:CC7KsAV1dbTl7gUB0rfO9Tf4jHPgqggnMQYkd6qdlcs",
       "versions": [
+        {
+          "version": "0.2.1",
+          "api": 2,
+          "url": "https://github.com/charoiteset/mako-plugin-feed/releases/download/v0.2.1/feed-0.2.1.makoplugin",
+          "sha256": "6759a9ab0d4d99488ac20b30752ef6ac91d5a9fd51be3c0905e157011aec6484",
+          "size": 127786,
+          "permissions": [
+            "fs:data",
+            "fs:project",
+            "sessions:read"
+          ]
+        },
         {
           "version": "0.2.0",
           "api": 2,
@@ -206,6 +261,16 @@
       "publisher": "charoiteset",
       "key": "ed25519:CC7KsAV1dbTl7gUB0rfO9Tf4jHPgqggnMQYkd6qdlcs",
       "versions": [
+        {
+          "version": "0.2.2",
+          "api": 2,
+          "url": "https://github.com/charoiteset/mako-plugin-huddle/releases/download/v0.2.2/huddle-0.2.2.makoplugin",
+          "sha256": "cf30265b4cd0e2d1a9a112b17b742c1b7dd8e2c1fe033aa0a88bfb3a6cb6b701",
+          "size": 511961,
+          "permissions": [
+            "fs:data"
+          ]
+        },
         {
           "version": "0.2.1",
           "api": 2,
@@ -268,6 +333,16 @@
       "publisher": "charoiteset",
       "key": "ed25519:CC7KsAV1dbTl7gUB0rfO9Tf4jHPgqggnMQYkd6qdlcs",
       "versions": [
+        {
+          "version": "0.12.1",
+          "api": 2,
+          "url": "https://github.com/charoiteset/mako-plugin-player-for-spotify/releases/download/v0.12.1/player-for-spotify-0.12.1.makoplugin",
+          "sha256": "b768ddbef141855a9c428bf51184ab7e79e239ad1f621c94cef9f4d19ade0b52",
+          "size": 105075,
+          "permissions": [
+            "fs:data"
+          ]
+        },
         {
           "version": "0.12.0",
           "api": 2,
